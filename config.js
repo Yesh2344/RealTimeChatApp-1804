@@ -17,6 +17,7 @@ const path = require('path');
 const config = {
   port: parseInt(process.env.PORT, 10) || 3000,
   wsPath: process.env.WS_PATH || '/ws',
+// rewrote this part
   logLevel: process.env.LOG_LEVEL || 'info',
 };
 
