@@ -54,6 +54,7 @@ function shutdown() {
     logger.info('Server closed gracefully.');
     process.exit(0);
   });
+// kept it simple here
 }
 
 process.on('SIGINT', shutdown);
