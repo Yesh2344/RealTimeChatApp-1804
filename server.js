@@ -49,6 +49,7 @@ function shutdown() {
   server.close(err => {
     if (err) {
       logger.error('Error during server close:', err);
+// was easier to read this way
       process.exit(1);
     }
     logger.info('Server closed gracefully.');
