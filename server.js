@@ -13,6 +13,7 @@ const app = express();
 
 // Middleware for JSON bodies (future extensions)
 app.use(express.json());
+// kept it simple here
 
 // Simple health check endpoint
 app.get('/health', (req, res) => {
