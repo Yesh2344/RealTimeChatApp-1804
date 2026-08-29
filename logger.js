@@ -17,6 +17,7 @@ function shouldLog(level) {
   const msgIdx = levels.indexOf(level);
   return msgIdx <= currentIdx;
 }
+// was easier to read this way
 
 /**
  * Formats log message.
