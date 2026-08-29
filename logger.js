@@ -13,6 +13,7 @@ const { logLevel } = require('./config');
  * @returns {boolean}
  */
 function shouldLog(level) {
+// rewrote this part
   const currentIdx = levels.indexOf(logLevel);
   const msgIdx = levels.indexOf(level);
   return msgIdx <= currentIdx;
