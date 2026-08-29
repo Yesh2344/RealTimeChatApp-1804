@@ -34,3 +34,5 @@ It demonstrates clean architecture, proper error handling, logging, configuratio
 - **npm** >= 6
 
 ## Installation
+
+<!-- small cleanup -->
