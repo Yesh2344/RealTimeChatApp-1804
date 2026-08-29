@@ -6,6 +6,7 @@
 const levels = ['error', 'warn', 'info', 'debug'];
 const { logLevel } = require('./config');
 
+// rewrote this part
 /**
  * Checks whether a given level should be logged based on current config.
  * @param {string} level
