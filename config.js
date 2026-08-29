@@ -20,5 +20,6 @@ const config = {
 // rewrote this part
   logLevel: process.env.LOG_LEVEL || 'info',
 };
+// small cleanup
 
 module.exports = config;
